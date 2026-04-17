@@ -1,0 +1,120 @@
+2026-04-14 19:02:35,656 - trading_bot - [32mINFO[0m - Logging initialized - Level: INFO, Directory: logs
+
+📊 Starting Paper Trading: 20 cycles on BTCINR
+   Starting Balance: ₹5,000
+   Risk per Trade: 5.0%
+   Max Position: 25.0%
+
+2026-04-14 19:02:35,656 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 19:02:35,659 - trading_bot.trading_engine - [32mINFO[0m - TradingEngine initialized in paper mode
+2026-04-14 19:02:35,659 - trading_bot.trading_engine - [32mINFO[0m - Paper Trading Mode: Starting balance 5,000 INR
+2026-04-14 19:02:35,660 - trading_bot.trading_engine - [32mINFO[0m - Starting balance: 5,000.00
+2026-04-14 19:02:35,660 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:35,834 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:35,834 - trading_bot.trading_engine - [32mINFO[0m - Cycle 1: SELL Signal Generated
+2026-04-14 19:02:35,834 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:35,834 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:36,905 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:37,023 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:37,023 - trading_bot.trading_engine - [32mINFO[0m - Cycle 2: SELL Signal Generated
+2026-04-14 19:02:37,023 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:37,023 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:38,028 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:38,148 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:38,148 - trading_bot.trading_engine - [32mINFO[0m - Cycle 3: SELL Signal Generated
+2026-04-14 19:02:38,149 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:38,149 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:39,152 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:39,277 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:39,277 - trading_bot.trading_engine - [32mINFO[0m - Cycle 4: SELL Signal Generated
+2026-04-14 19:02:39,278 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:39,278 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:40,279 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:40,401 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:40,401 - trading_bot.trading_engine - [32mINFO[0m - Cycle 5: SELL Signal Generated
+2026-04-14 19:02:40,401 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:40,401 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:41,405 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:41,509 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:41,509 - trading_bot.trading_engine - [32mINFO[0m - Cycle 6: SELL Signal Generated
+2026-04-14 19:02:41,509 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:41,509 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:42,588 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:42,682 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:42,682 - trading_bot.trading_engine - [32mINFO[0m - Cycle 7: SELL Signal Generated
+2026-04-14 19:02:42,682 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:42,682 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:43,684 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:43,788 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:43,788 - trading_bot.trading_engine - [32mINFO[0m - Cycle 8: SELL Signal Generated
+2026-04-14 19:02:43,788 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:43,788 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:44,791 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:44,924 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:44,924 - trading_bot.trading_engine - [32mINFO[0m - Cycle 9: SELL Signal Generated
+2026-04-14 19:02:44,924 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:44,924 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:45,926 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:46,035 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:46,035 - trading_bot.trading_engine - [32mINFO[0m - Cycle 10: SELL Signal Generated
+2026-04-14 19:02:46,035 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:46,035 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:47,037 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:47,186 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:47,187 - trading_bot.trading_engine - [32mINFO[0m - Cycle 11: SELL Signal Generated
+2026-04-14 19:02:47,187 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:47,187 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:48,303 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:48,427 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:48,427 - trading_bot.trading_engine - [32mINFO[0m - Cycle 12: SELL Signal Generated
+2026-04-14 19:02:48,427 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:48,427 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:49,428 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:49,550 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:49,550 - trading_bot.trading_engine - [32mINFO[0m - Cycle 13: SELL Signal Generated
+2026-04-14 19:02:49,550 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:49,550 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:50,555 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:50,668 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:50,668 - trading_bot.trading_engine - [32mINFO[0m - Cycle 14: SELL Signal Generated
+2026-04-14 19:02:50,668 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:50,668 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:51,673 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:51,792 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:51,792 - trading_bot.trading_engine - [32mINFO[0m - Cycle 15: SELL Signal Generated
+2026-04-14 19:02:51,792 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:51,792 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:52,792 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:52,956 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:52,956 - trading_bot.trading_engine - [32mINFO[0m - Cycle 16: SELL Signal Generated
+2026-04-14 19:02:52,956 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:52,957 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:54,033 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:54,131 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:54,131 - trading_bot.trading_engine - [32mINFO[0m - Cycle 17: SELL Signal Generated
+2026-04-14 19:02:54,131 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:54,131 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:55,132 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:55,258 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:55,258 - trading_bot.trading_engine - [32mINFO[0m - Cycle 18: SELL Signal Generated
+2026-04-14 19:02:55,258 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:55,258 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:56,260 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:56,384 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:56,384 - trading_bot.trading_engine - [32mINFO[0m - Cycle 19: SELL Signal Generated
+2026-04-14 19:02:56,384 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:56,384 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:57,385 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 19:02:57,514 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 19:02:57,514 - trading_bot.trading_engine - [32mINFO[0m - Cycle 20: SELL Signal Generated
+2026-04-14 19:02:57,514 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 7114286.00, SL: 7256571.72, TP: 6758571.70
+2026-04-14 19:02:57,514 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00017570 @7114286.00
+2026-04-14 19:02:58,515 - trading_bot.trading_engine - [33mWARNING[0m - Shutting down...
+2026-04-14 19:02:58,517 - trading_bot.trading_engine - [32mINFO[0m - ======================================================================
+2026-04-14 19:02:58,517 - trading_bot.trading_engine - [32mINFO[0m - Final Equity: $5000.00
+2026-04-14 19:02:58,517 - trading_bot.trading_engine - [32mINFO[0m - P&L: $0.00 (0.00%)
+2026-04-14 19:02:58,517 - trading_bot.trading_engine - [32mINFO[0m - Trades: 0
+2026-04-14 19:02:58,518 - trading_bot.trading_engine - [32mINFO[0m - ======================================================================
+
+✅ Paper Trading Complete!
+

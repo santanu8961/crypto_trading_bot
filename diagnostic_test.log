@@ -1,0 +1,70 @@
+2026-04-16 20:52:20,489 - src.api_client - [DEBUG] - [DIAG] Fetching candlesticks: pair=BTCINR, candle_pair=I-BTC_INR, url=https://public.coindcx.com/market_data/candles?pair=I-BTC_INR&interval=1h&limit=10
+2026-04-16 20:52:20,493 - urllib3.connectionpool - [DEBUG] - Starting new HTTPS connection (1): public.coindcx.com:443
+2026-04-16 20:52:20,585 - urllib3.connectionpool - [DEBUG] - https://public.coindcx.com:443 "GET /market_data/candles?pair=I-BTC_INR&interval=1h&limit=10 HTTP/1.1" 200 None
+2026-04-16 20:52:20,587 - src.api_client - [DEBUG] - [DIAG] Candlestick response: status=200
+2026-04-16 20:52:20,587 - src.api_client - [INFO] - ✓ Fetched 10 REAL candles for BTCINR (API pair: I-BTC_INR)
+2026-04-16 20:52:20,587 - src.api_client - [DEBUG] - [DIAG] Fetching candlesticks: pair=ETHINR, candle_pair=I-ETH_INR, url=https://public.coindcx.com/market_data/candles?pair=I-ETH_INR&interval=1h&limit=10
+2026-04-16 20:52:20,588 - urllib3.connectionpool - [DEBUG] - Starting new HTTPS connection (1): public.coindcx.com:443
+2026-04-16 20:52:20,692 - urllib3.connectionpool - [DEBUG] - https://public.coindcx.com:443 "GET /market_data/candles?pair=I-ETH_INR&interval=1h&limit=10 HTTP/1.1" 200 None
+2026-04-16 20:52:20,693 - src.api_client - [DEBUG] - [DIAG] Candlestick response: status=200
+2026-04-16 20:52:20,693 - src.api_client - [INFO] - ✓ Fetched 10 REAL candles for ETHINR (API pair: I-ETH_INR)
+2026-04-16 20:52:20,693 - src.api_client - [DEBUG] - [DIAG] Fetching candlesticks: pair=XRPINR, candle_pair=I-XRP_INR, url=https://public.coindcx.com/market_data/candles?pair=I-XRP_INR&interval=1h&limit=10
+2026-04-16 20:52:20,694 - urllib3.connectionpool - [DEBUG] - Starting new HTTPS connection (1): public.coindcx.com:443
+2026-04-16 20:52:20,776 - urllib3.connectionpool - [DEBUG] - https://public.coindcx.com:443 "GET /market_data/candles?pair=I-XRP_INR&interval=1h&limit=10 HTTP/1.1" 200 None
+2026-04-16 20:52:20,778 - src.api_client - [DEBUG] - [DIAG] Candlestick response: status=200
+2026-04-16 20:52:20,778 - src.api_client - [INFO] - ✓ Fetched 10 REAL candles for XRPINR (API pair: I-XRP_INR)
+2026-04-16 20:52:20,779 - src.api_client - [DEBUG] - [DIAG] Fetching candlesticks: pair=SOLINR, candle_pair=I-SOL_INR, url=https://public.coindcx.com/market_data/candles?pair=I-SOL_INR&interval=1h&limit=10
+2026-04-16 20:52:20,779 - urllib3.connectionpool - [DEBUG] - Starting new HTTPS connection (1): public.coindcx.com:443
+2026-04-16 20:52:20,871 - urllib3.connectionpool - [DEBUG] - https://public.coindcx.com:443 "GET /market_data/candles?pair=I-SOL_INR&interval=1h&limit=10 HTTP/1.1" 200 None
+2026-04-16 20:52:20,871 - src.api_client - [DEBUG] - [DIAG] Candlestick response: status=200
+2026-04-16 20:52:20,871 - src.api_client - [INFO] - ✓ Fetched 10 REAL candles for SOLINR (API pair: I-SOL_INR)
+2026-04-16 20:52:21,879 - urllib3.connectionpool - [DEBUG] - Starting new HTTPS connection (1): apigw.coindcx.com:443
+2026-04-16 20:52:21,991 - urllib3.connectionpool - [DEBUG] - https://apigw.coindcx.com:443 "GET /exchange/ticker HTTP/1.1" 200 None
+2026-04-16 20:52:23,006 - trading_bot.market_data - [INFO] - MarketDataAnalyzer initialized
+2026-04-16 20:52:23,006 - src.api_client - [DEBUG] - [DIAG] Fetching candlesticks: pair=BTCINR, candle_pair=I-BTC_INR, url=https://public.coindcx.com/market_data/candles?pair=I-BTC_INR&interval=1h&limit=200
+2026-04-16 20:52:23,007 - urllib3.connectionpool - [DEBUG] - Starting new HTTPS connection (1): public.coindcx.com:443
+2026-04-16 20:52:23,137 - urllib3.connectionpool - [DEBUG] - https://public.coindcx.com:443 "GET /market_data/candles?pair=I-BTC_INR&interval=1h&limit=200 HTTP/1.1" 200 None
+2026-04-16 20:52:23,139 - src.api_client - [DEBUG] - [DIAG] Candlestick response: status=200
+2026-04-16 20:52:23,139 - src.api_client - [INFO] - ✓ Fetched 200 REAL candles for BTCINR (API pair: I-BTC_INR)
+2026-04-16 20:52:23,140 - trading_bot.market_data - [DEBUG] - ✓ Fetched 200 REAL candles for BTCINR/1h
+2026-04-16 20:52:23,145 - trading_bot.market_data - [DEBUG] - Market analysis for BTCINR: price=7056788.00
+2026-04-16 20:52:23,146 - src.api_client - [DEBUG] - [DIAG] Fetching candlesticks: pair=ETHINR, candle_pair=I-ETH_INR, url=https://public.coindcx.com/market_data/candles?pair=I-ETH_INR&interval=1h&limit=200
+2026-04-16 20:52:23,146 - urllib3.connectionpool - [DEBUG] - Starting new HTTPS connection (1): public.coindcx.com:443
+2026-04-16 20:52:23,259 - urllib3.connectionpool - [DEBUG] - https://public.coindcx.com:443 "GET /market_data/candles?pair=I-ETH_INR&interval=1h&limit=200 HTTP/1.1" 200 None
+2026-04-16 20:52:23,261 - src.api_client - [DEBUG] - [DIAG] Candlestick response: status=200
+2026-04-16 20:52:23,261 - src.api_client - [INFO] - ✓ Fetched 200 REAL candles for ETHINR (API pair: I-ETH_INR)
+2026-04-16 20:52:23,262 - trading_bot.market_data - [DEBUG] - ✓ Fetched 200 REAL candles for ETHINR/1h
+2026-04-16 20:52:23,266 - trading_bot.market_data - [DEBUG] - Market analysis for ETHINR: price=220500.00
+2026-04-16 20:52:23,266 - src.api_client - [DEBUG] - [DIAG] Fetching candlesticks: pair=XRPINR, candle_pair=I-XRP_INR, url=https://public.coindcx.com/market_data/candles?pair=I-XRP_INR&interval=1h&limit=200
+2026-04-16 20:52:23,267 - urllib3.connectionpool - [DEBUG] - Starting new HTTPS connection (1): public.coindcx.com:443
+2026-04-16 20:52:23,373 - urllib3.connectionpool - [DEBUG] - https://public.coindcx.com:443 "GET /market_data/candles?pair=I-XRP_INR&interval=1h&limit=200 HTTP/1.1" 200 None
+2026-04-16 20:52:23,375 - src.api_client - [DEBUG] - [DIAG] Candlestick response: status=200
+2026-04-16 20:52:23,376 - src.api_client - [INFO] - ✓ Fetched 200 REAL candles for XRPINR (API pair: I-XRP_INR)
+2026-04-16 20:52:23,377 - trading_bot.market_data - [DEBUG] - ✓ Fetched 200 REAL candles for XRPINR/1h
+2026-04-16 20:52:23,382 - trading_bot.market_data - [DEBUG] - Market analysis for XRPINR: price=135.65
+2026-04-16 20:52:23,382 - src.api_client - [DEBUG] - [DIAG] Fetching candlesticks: pair=SOLINR, candle_pair=I-SOL_INR, url=https://public.coindcx.com/market_data/candles?pair=I-SOL_INR&interval=1h&limit=200
+2026-04-16 20:52:23,383 - urllib3.connectionpool - [DEBUG] - Starting new HTTPS connection (1): public.coindcx.com:443
+2026-04-16 20:52:23,490 - urllib3.connectionpool - [DEBUG] - https://public.coindcx.com:443 "GET /market_data/candles?pair=I-SOL_INR&interval=1h&limit=200 HTTP/1.1" 200 None
+2026-04-16 20:52:23,492 - src.api_client - [DEBUG] - [DIAG] Candlestick response: status=200
+2026-04-16 20:52:23,492 - src.api_client - [INFO] - ✓ Fetched 200 REAL candles for SOLINR (API pair: I-SOL_INR)
+2026-04-16 20:52:23,493 - trading_bot.market_data - [DEBUG] - ✓ Fetched 200 REAL candles for SOLINR/1h
+2026-04-16 20:52:23,498 - trading_bot.market_data - [DEBUG] - Market analysis for SOLINR: price=8190.00
+2026-04-16 20:52:24,502 - trading_bot.market_data - [INFO] - MarketDataAnalyzer initialized
+2026-04-16 20:52:24,504 - urllib3.connectionpool - [DEBUG] - Starting new HTTPS connection (1): apigw.coindcx.com:443
+2026-04-16 20:52:24,625 - urllib3.connectionpool - [DEBUG] - https://apigw.coindcx.com:443 "GET /exchange/ticker HTTP/1.1" 200 None
+2026-04-16 20:52:25,640 - trading_bot.market_data - [INFO] - MarketDataAnalyzer initialized
+2026-04-16 20:52:25,640 - src.api_client - [DEBUG] - [DIAG] Fetching candlesticks: pair=BTCINR, candle_pair=I-BTC_INR, url=https://public.coindcx.com/market_data/candles?pair=I-BTC_INR&interval=1h&limit=5
+2026-04-16 20:52:25,641 - urllib3.connectionpool - [DEBUG] - Starting new HTTPS connection (1): public.coindcx.com:443
+2026-04-16 20:52:25,744 - urllib3.connectionpool - [DEBUG] - https://public.coindcx.com:443 "GET /market_data/candles?pair=I-BTC_INR&interval=1h&limit=5 HTTP/1.1" 200 None
+2026-04-16 20:52:25,744 - src.api_client - [DEBUG] - [DIAG] Candlestick response: status=200
+2026-04-16 20:52:25,744 - src.api_client - [INFO] - ✓ Fetched 5 REAL candles for BTCINR (API pair: I-BTC_INR)
+2026-04-16 20:52:25,745 - trading_bot.market_data - [INFO] - Generated 5 synthetic candles for BTCINR
+2026-04-16 20:52:25,745 - DIAGNOSTIC - [ERROR] - Fatal error during diagnostic test: 'dict' object has no attribute 'close'
+Traceback (most recent call last):
+  File "/Users/santanuroy/crypto_trading_bot/diagnostic_test.py", line 288, in main
+    test_data_source_comparison()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/santanuroy/crypto_trading_bot/diagnostic_test.py", line 249, in test_data_source_comparison
+    real_range = max([c.close for c in real_candles]) - min([c.close for c in real_candles])
+                      ^^^^^^^
+AttributeError: 'dict' object has no attribute 'close'

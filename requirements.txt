@@ -1,0 +1,16 @@
+# Core Dependencies
+requests>=2.31.0              # HTTP client for CoinDCX REST API
+python-dotenv>=1.0.0          # Load environment variables from .env
+
+# WebSocket & Real-time
+python-socketio>=5.9.0        # Socket.IO client for real-time updates
+
+# Data & Analysis
+numpy>=2.0.0                  # Numerical computing
+pandas>=2.0.0                 # Data manipulation
+
+# Logging & Monitoring
+python-json-logger>=2.0.0     # JSON logging format
+
+# Utilities
+aiohttp>=3.9.0                # Async HTTP client

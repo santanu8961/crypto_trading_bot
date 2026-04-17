@@ -1,0 +1,795 @@
+2026-04-14 18:33:07,781 - trading_bot - [32mINFO[0m - Logging initialized - Level: INFO, Directory: logs
+
+📊 Starting Paper Trading: 100 cycles on BTCINR
+   Starting Balance: ₹5,000
+   Risk per Trade: 5.0%
+   Max Position: 25.0%
+
+2026-04-14 18:33:07,781 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:07,785 - trading_bot.trading_engine - [32mINFO[0m - TradingEngine initialized in paper mode
+2026-04-14 18:33:07,785 - trading_bot.trading_engine - [32mINFO[0m - Paper Trading Mode: Starting balance 5,000 INR
+2026-04-14 18:33:07,785 - trading_bot.trading_engine - [32mINFO[0m - Starting balance: 5,000.00
+2026-04-14 18:33:07,786 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:07,955 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:07,956 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:07,962 - trading_bot.trading_engine - [32mINFO[0m - Cycle 1: SELL Signal Generated
+2026-04-14 18:33:07,962 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 4579855.85, SL: 4746812.52, TP: 4245942.51
+2026-04-14 18:33:07,962 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00027293 @4579855.85
+2026-04-14 18:33:08,962 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:09,064 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:09,065 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:09,068 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @3755355.72, P&L: +225.03
+2026-04-14 18:33:09,068 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:09,294 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:09,295 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:09,297 - trading_bot.trading_engine - [32mINFO[0m - Cycle 2: BUY Signal Generated
+2026-04-14 18:33:09,297 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3099948.86, SL: 2960089.73, TP: 3379667.13
+Liquidation buffer may be insufficient. SL: 2960089.727633284, Liq: 5166581.437319856
+2026-04-14 18:33:09,297 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00040323 @3099948.86
+2026-04-14 18:33:10,299 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:10,405 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:10,405 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:10,408 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @2655668.62, P&L: -179.15
+2026-04-14 18:33:10,410 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:10,516 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:10,517 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:10,523 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: BUY - Bullish divergence detected
+2026-04-14 18:33:10,523 - trading_bot.trading_engine - [32mINFO[0m - Cycle 3: BUY Signal Generated
+2026-04-14 18:33:10,523 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3199922.87, SL: 3053108.61, TP: 3493551.40
+Liquidation buffer may be insufficient. SL: 3053108.6055344995, Liq: 5333204.781647053
+2026-04-14 18:33:10,524 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00039063 @3199922.87
+2026-04-14 18:33:11,526 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:11,652 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:11,653 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:11,656 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @2769332.84, P&L: -168.20
+2026-04-14 18:33:11,656 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:11,760 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:11,761 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:11,764 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 18:33:11,764 - trading_bot.trading_engine - [32mINFO[0m - Cycle 4: SELL Signal Generated
+2026-04-14 18:33:11,764 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3968960.55, SL: 4125489.61, TP: 3655902.43
+2026-04-14 18:33:11,764 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00031494 @3968960.55
+2026-04-14 18:33:12,769 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:12,868 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:12,868 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:12,871 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:13,020 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:13,021 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:14,030 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:14,148 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:14,149 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:14,152 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @4210641.71, P&L: -76.12
+2026-04-14 18:33:14,152 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:14,280 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:14,281 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:14,284 - trading_bot.trading_engine - [32mINFO[0m - Cycle 6: BUY Signal Generated
+2026-04-14 18:33:14,284 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 4465225.89, SL: 4288885.49, TP: 4817906.70
+Liquidation buffer may be insufficient. SL: 4288885.492662907, Liq: 7442043.156402459
+2026-04-14 18:33:14,284 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00027994 @4465225.89
+2026-04-14 18:33:15,286 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:15,404 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:15,405 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:15,408 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @3865604.29, P&L: -167.86
+2026-04-14 18:33:15,408 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:15,556 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:15,557 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:15,561 - trading_bot.trading_engine - [32mINFO[0m - Cycle 7: SELL Signal Generated
+2026-04-14 18:33:15,561 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3767443.19, SL: 3955815.35, TP: 3376784.17
+2026-04-14 18:33:15,561 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00033179 @3767443.19
+2026-04-14 18:33:16,563 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:16,744 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:16,744 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:16,749 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @3958495.82, P&L: -63.39
+2026-04-14 18:33:16,749 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:16,848 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:16,849 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:16,851 - trading_bot.trading_engine - [32mINFO[0m - Cycle 8: SELL Signal Generated
+2026-04-14 18:33:16,851 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 5511571.08, SL: 5747247.46, TP: 5040218.33
+2026-04-14 18:33:16,851 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00022680 @5511571.08
+2026-04-14 18:33:17,853 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:17,952 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:17,953 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:17,955 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @3182552.36, P&L: +528.21
+2026-04-14 18:33:17,955 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:18,046 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:18,047 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:19,053 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:19,153 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:19,153 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:20,162 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:20,401 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:20,402 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:20,407 - trading_bot.trading_engine - [32mINFO[0m - Cycle 11: SELL Signal Generated
+2026-04-14 18:33:20,407 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 5245011.68, SL: 5473237.34, TP: 4788560.36
+2026-04-14 18:33:20,407 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00023832 @5245011.68
+2026-04-14 18:33:21,409 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:21,516 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:21,517 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:21,520 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @3507195.50, P&L: +414.16
+2026-04-14 18:33:21,520 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:21,709 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:21,710 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:21,715 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: BUY - Bullish divergence detected
+2026-04-14 18:33:21,715 - trading_bot.trading_engine - [32mINFO[0m - Cycle 12: BUY Signal Generated
+2026-04-14 18:33:21,715 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 2375921.59, SL: 2260946.52, TP: 2605871.73
+Liquidation buffer may be insufficient. SL: 2260946.520366912, Liq: 3959869.3150994745
+2026-04-14 18:33:21,715 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00052611 @2375921.59
+2026-04-14 18:33:22,718 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:22,946 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:22,946 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:22,951 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @6214895.96, P&L: +2019.73
+2026-04-14 18:33:22,951 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:23,040 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:23,040 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:24,048 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:24,160 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:24,161 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:25,166 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:25,269 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:25,269 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:25,272 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - MACD bearish crossover
+2026-04-14 18:33:25,272 - trading_bot.trading_engine - [32mINFO[0m - Cycle 15: SELL Signal Generated
+2026-04-14 18:33:25,272 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 4019787.65, SL: 4213153.80, TP: 3633055.36
+2026-04-14 18:33:25,272 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00031096 @4019787.65
+2026-04-14 18:33:26,275 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:26,412 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:26,412 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:26,416 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @3066888.68, P&L: +296.32
+2026-04-14 18:33:26,416 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:26,524 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:26,525 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:26,528 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - MACD bearish crossover
+2026-04-14 18:33:26,528 - trading_bot.trading_engine - [32mINFO[0m - Cycle 16: SELL Signal Generated
+2026-04-14 18:33:26,528 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 5239587.40, SL: 5443160.93, TP: 4832440.36
+2026-04-14 18:33:26,528 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00023857 @5239587.40
+2026-04-14 18:33:27,533 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:27,640 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:27,641 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:27,644 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @3819560.80, P&L: +338.77
+2026-04-14 18:33:27,645 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:27,742 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:27,743 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:28,746 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:28,880 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:28,881 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:28,885 - trading_bot.trading_engine - [32mINFO[0m - Cycle 18: BUY Signal Generated
+2026-04-14 18:33:28,885 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 2530443.70, SL: 2403921.51, TP: 2784367.92
+Liquidation buffer may be insufficient. SL: 2403921.511777383, Liq: 4217406.161012952
+2026-04-14 18:33:28,885 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00049398 @2530443.70
+2026-04-14 18:33:29,887 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:29,988 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:29,989 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:29,991 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @4313708.58, P&L: +880.91
+2026-04-14 18:33:29,992 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:30,235 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:30,235 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:31,243 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:31,374 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:31,375 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:31,379 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - MACD bearish crossover
+2026-04-14 18:33:31,379 - trading_bot.trading_engine - [32mINFO[0m - Cycle 20: SELL Signal Generated
+2026-04-14 18:33:31,379 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3862336.73, SL: 4016425.87, TP: 3554158.44
+2026-04-14 18:33:31,379 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00032364 @3862336.73
+2026-04-14 18:33:32,385 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:32,516 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:32,517 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:32,521 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @2577613.48, P&L: +415.79
+2026-04-14 18:33:32,521 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:32,616 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:32,617 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:32,620 - trading_bot.trading_engine - [32mINFO[0m - Cycle 21: SELL Signal Generated
+2026-04-14 18:33:32,620 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3484161.25, SL: 3637753.74, TP: 3176976.28
+2026-04-14 18:33:32,620 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00035877 @3484161.25
+2026-04-14 18:33:33,625 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:33,756 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:33,757 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:33,761 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:33,893 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:33,893 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:33,897 - trading_bot.trading_engine - [32mINFO[0m - Cycle 22: SELL Signal Generated
+2026-04-14 18:33:33,897 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 4381041.06, SL: 4562466.58, TP: 4018190.00
+2026-04-14 18:33:33,897 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00028532 @4381041.06
+2026-04-14 18:33:34,902 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:35,012 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:35,013 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:35,015 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @2899823.99, P&L: +422.62
+2026-04-14 18:33:35,015 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:35,168 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:35,169 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:35,173 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - MACD bearish crossover
+2026-04-14 18:33:35,173 - trading_bot.trading_engine - [32mINFO[0m - Cycle 23: SELL Signal Generated
+2026-04-14 18:33:35,173 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 2901210.27, SL: 3019902.88, TP: 2663825.03
+2026-04-14 18:33:35,173 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00043085 @2901210.27
+2026-04-14 18:33:36,178 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:36,292 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:36,292 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:36,296 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @4590140.91, P&L: -727.68
+2026-04-14 18:33:36,298 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:36,388 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:36,388 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:36,391 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 18:33:36,391 - trading_bot.trading_engine - [32mINFO[0m - Cycle 24: SELL Signal Generated
+2026-04-14 18:33:36,391 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 4268571.24, SL: 4450305.22, TP: 3905103.30
+2026-04-14 18:33:36,391 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00029284 @4268571.24
+2026-04-14 18:33:37,396 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:37,508 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:37,509 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:37,512 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @3890345.84, P&L: +110.76
+2026-04-14 18:33:37,512 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:37,634 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:37,634 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:37,638 - trading_bot.trading_engine - [32mINFO[0m - Cycle 25: SELL Signal Generated
+2026-04-14 18:33:37,638 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 4704069.36, SL: 4938303.11, TP: 4235601.85
+2026-04-14 18:33:37,638 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00026573 @4704069.36
+2026-04-14 18:33:38,641 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:38,744 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:38,745 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:38,747 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @3331630.06, P&L: +364.69
+2026-04-14 18:33:38,747 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:38,832 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:38,832 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:38,835 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - MACD bearish crossover
+2026-04-14 18:33:38,835 - trading_bot.trading_engine - [32mINFO[0m - Cycle 26: SELL Signal Generated
+2026-04-14 18:33:38,835 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3546857.48, SL: 3711123.19, TP: 3218326.06
+2026-04-14 18:33:38,835 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00035242 @3546857.48
+2026-04-14 18:33:39,839 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:39,937 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:39,938 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:39,940 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @3833772.95, P&L: -101.12
+2026-04-14 18:33:39,941 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:40,114 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:40,114 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:41,124 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:41,261 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:41,261 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:42,266 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:42,376 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:42,377 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:42,380 - trading_bot.trading_engine - [32mINFO[0m - Cycle 29: BUY Signal Generated
+2026-04-14 18:33:42,380 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3606764.36, SL: 3439858.32, TP: 3940576.44
+Liquidation buffer may be insufficient. SL: 3439858.3202250083, Liq: 6011273.932144896
+2026-04-14 18:33:42,380 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00034657 @3606764.36
+2026-04-14 18:33:43,385 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:43,602 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:43,603 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:43,607 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @4328378.39, P&L: +250.09
+2026-04-14 18:33:43,608 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:43,724 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:43,725 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:43,727 - trading_bot.trading_engine - [32mINFO[0m - Cycle 30: SELL Signal Generated
+2026-04-14 18:33:43,727 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3375294.10, SL: 3526114.12, TP: 3073654.05
+2026-04-14 18:33:43,727 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00037034 @3375294.10
+2026-04-14 18:33:44,727 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:44,836 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:44,837 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:44,839 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @4621098.83, P&L: -461.37
+2026-04-14 18:33:44,839 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:44,952 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:44,953 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:45,956 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:46,077 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:46,077 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:46,081 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 18:33:46,081 - trading_bot.trading_engine - [32mINFO[0m - Cycle 32: SELL Signal Generated
+2026-04-14 18:33:46,081 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3945303.03, SL: 4094477.23, TP: 3646954.63
+2026-04-14 18:33:46,081 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00031683 @3945303.03
+2026-04-14 18:33:47,086 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:47,208 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:47,209 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:47,213 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @6656257.36, P&L: -858.92
+2026-04-14 18:33:47,213 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:47,304 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:47,305 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:47,308 - trading_bot.trading_engine - [32mINFO[0m - Cycle 33: SELL Signal Generated
+2026-04-14 18:33:47,308 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3128161.93, SL: 3269442.06, TP: 2845601.68
+2026-04-14 18:33:47,309 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00039960 @3128161.93
+2026-04-14 18:33:48,309 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:48,416 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:48,417 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:48,419 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @3603135.91, P&L: -189.80
+2026-04-14 18:33:48,419 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:48,707 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:48,707 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:48,712 - trading_bot.trading_engine - [32mINFO[0m - Cycle 34: BUY Signal Generated
+2026-04-14 18:33:48,712 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 4032062.99, SL: 3878173.38, TP: 4339842.20
+Liquidation buffer may be insufficient. SL: 3878173.380058937, Liq: 6720104.980583847
+2026-04-14 18:33:48,712 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00031001 @4032062.99
+2026-04-14 18:33:49,717 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:49,822 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:49,823 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:49,825 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:49,932 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:49,933 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:50,939 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:51,081 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:51,081 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:51,086 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @3132032.99, P&L: -279.02
+2026-04-14 18:33:51,086 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:51,184 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:51,185 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:52,191 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:52,370 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:52,371 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:52,376 - trading_bot.trading_engine - [32mINFO[0m - Cycle 37: BUY Signal Generated
+2026-04-14 18:33:52,376 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3348975.53, SL: 3198396.84, TP: 3650132.91
+Liquidation buffer may be insufficient. SL: 3198396.8439719947, Liq: 5581625.88785915
+2026-04-14 18:33:52,376 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00037325 @3348975.53
+2026-04-14 18:33:53,378 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:53,495 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:53,495 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:53,498 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @2646906.77, P&L: -262.05
+2026-04-14 18:33:53,498 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:53,588 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:53,589 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:53,592 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - MACD bearish crossover
+2026-04-14 18:33:53,592 - trading_bot.trading_engine - [32mINFO[0m - Cycle 38: SELL Signal Generated
+2026-04-14 18:33:53,592 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3707998.03, SL: 3860288.92, TP: 3403416.25
+2026-04-14 18:33:53,592 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00033711 @3707998.03
+2026-04-14 18:33:54,593 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:54,706 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:54,707 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:54,710 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:54,824 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:54,825 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:54,829 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 18:33:54,829 - trading_bot.trading_engine - [32mINFO[0m - Cycle 39: SELL Signal Generated
+2026-04-14 18:33:54,829 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3606007.80, SL: 3740842.99, TP: 3336337.43
+2026-04-14 18:33:54,829 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00034664 @3606007.80
+2026-04-14 18:33:55,834 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:55,949 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:55,949 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:55,952 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @5551641.57, P&L: -674.44
+2026-04-14 18:33:55,952 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:56,064 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:56,065 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:56,067 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 18:33:56,068 - trading_bot.trading_engine - [32mINFO[0m - Cycle 40: SELL Signal Generated
+2026-04-14 18:33:56,068 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3444348.02, SL: 3580639.97, TP: 3171764.11
+2026-04-14 18:33:56,068 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00036291 @3444348.02
+2026-04-14 18:33:57,073 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:57,185 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:57,186 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:57,188 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @4013794.29, P&L: -206.66
+2026-04-14 18:33:57,188 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:57,358 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:57,359 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:58,368 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:58,480 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:58,481 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:58,484 - trading_bot.trading_engine - [32mINFO[0m - Cycle 42: BUY Signal Generated
+2026-04-14 18:33:58,484 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 2229235.00, SL: 2130561.80, TP: 2426581.41
+Liquidation buffer may be insufficient. SL: 2130561.797614164, Liq: 3715391.670562353
+2026-04-14 18:33:58,484 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00056073 @2229235.00
+2026-04-14 18:33:59,485 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:33:59,588 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:59,589 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:59,591 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @3442231.54, P&L: +680.16
+2026-04-14 18:33:59,591 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:33:59,676 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:33:59,677 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:33:59,679 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 18:33:59,679 - trading_bot.trading_engine - [32mINFO[0m - Cycle 43: SELL Signal Generated
+2026-04-14 18:33:59,679 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 4122110.83, SL: 4268365.19, TP: 3829602.11
+2026-04-14 18:33:59,679 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00030324 @4122110.83
+2026-04-14 18:34:00,680 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:00,784 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:00,785 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:00,787 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:00,892 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:00,893 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:00,896 - trading_bot.trading_engine - [32mINFO[0m - Cycle 44: BUY Signal Generated
+2026-04-14 18:34:00,896 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 2823350.61, SL: 2708959.88, TP: 3052132.07
+Liquidation buffer may be insufficient. SL: 2708959.8752076533, Liq: 4705584.342054882
+2026-04-14 18:34:00,896 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00044274 @2823350.61
+2026-04-14 18:34:01,900 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:02,012 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:02,013 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:02,015 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @3485504.87, P&L: +293.16
+2026-04-14 18:34:02,015 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:02,116 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:02,117 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:02,119 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: BUY - Bullish divergence detected
+2026-04-14 18:34:02,119 - trading_bot.trading_engine - [32mINFO[0m - Cycle 45: BUY Signal Generated
+2026-04-14 18:34:02,119 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 4745233.73, SL: 4531105.72, TP: 5173489.75
+Liquidation buffer may be insufficient. SL: 4531105.717261421, Liq: 7908722.882838087
+2026-04-14 18:34:02,119 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00026342 @4745233.73
+2026-04-14 18:34:03,121 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:03,220 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:03,221 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:03,223 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @2715892.52, P&L: -534.57
+2026-04-14 18:34:03,223 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:03,333 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:03,333 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:04,338 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:04,444 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:04,445 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:04,447 - trading_bot.trading_engine - [32mINFO[0m - Cycle 47: SELL Signal Generated
+2026-04-14 18:34:04,447 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 4500489.64, SL: 4685030.26, TP: 4131408.39
+2026-04-14 18:34:04,447 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00027775 @4500489.64
+2026-04-14 18:34:05,448 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:05,552 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:05,553 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:05,555 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @2788281.61, P&L: +475.56
+2026-04-14 18:34:05,555 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:05,665 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:05,665 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:05,667 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 18:34:05,667 - trading_bot.trading_engine - [32mINFO[0m - Cycle 48: SELL Signal Generated
+2026-04-14 18:34:05,667 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3298599.03, SL: 3439744.68, TP: 3016307.71
+2026-04-14 18:34:05,668 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00037895 @3298599.03
+2026-04-14 18:34:06,671 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:06,781 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:06,781 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:06,784 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @3448609.12, P&L: -56.85
+2026-04-14 18:34:06,784 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:06,892 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:06,892 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:07,896 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:08,033 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:08,033 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:09,039 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:09,144 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:09,145 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:10,148 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:10,326 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:10,327 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:11,336 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:11,444 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:11,445 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:12,448 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:12,569 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:12,569 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:12,573 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 18:34:12,573 - trading_bot.trading_engine - [32mINFO[0m - Cycle 54: SELL Signal Generated
+2026-04-14 18:34:12,573 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3128241.54, SL: 3250685.40, TP: 2883353.80
+2026-04-14 18:34:12,573 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00039959 @3128241.54
+2026-04-14 18:34:13,578 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:13,778 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:13,778 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:13,782 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @3958620.24, P&L: -331.81
+2026-04-14 18:34:13,782 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:13,872 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:13,873 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:14,877 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:14,999 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:15,000 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:15,003 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 18:34:15,003 - trading_bot.trading_engine - [32mINFO[0m - Cycle 56: SELL Signal Generated
+2026-04-14 18:34:15,003 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3422907.61, SL: 3558188.46, TP: 3152345.90
+2026-04-14 18:34:15,003 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00036519 @3422907.61
+2026-04-14 18:34:16,005 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:16,116 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:16,117 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:16,119 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @4744264.76, P&L: -482.54
+2026-04-14 18:34:16,119 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:16,210 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:16,210 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:16,213 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 18:34:16,213 - trading_bot.trading_engine - [32mINFO[0m - Cycle 57: SELL Signal Generated
+2026-04-14 18:34:16,213 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 4552264.07, SL: 4718158.10, TP: 4220476.01
+2026-04-14 18:34:16,213 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00027459 @4552264.07
+2026-04-14 18:34:17,218 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:17,332 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:17,333 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:17,336 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @3509343.65, P&L: +286.37
+2026-04-14 18:34:17,336 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:17,465 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:17,465 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:17,469 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 18:34:17,469 - trading_bot.trading_engine - [32mINFO[0m - Cycle 58: SELL Signal Generated
+2026-04-14 18:34:17,469 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 4048921.35, SL: 4205679.83, TP: 3735404.39
+2026-04-14 18:34:17,469 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00030872 @4048921.35
+2026-04-14 18:34:18,474 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:18,572 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:18,573 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:18,575 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @4924795.33, P&L: -270.40
+2026-04-14 18:34:18,575 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:18,680 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:18,681 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:18,683 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - MACD bearish crossover
+2026-04-14 18:34:18,683 - trading_bot.trading_engine - [32mINFO[0m - Cycle 59: SELL Signal Generated
+2026-04-14 18:34:18,683 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3236313.14, SL: 3354295.05, TP: 3000349.33
+2026-04-14 18:34:18,683 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00038624 @3236313.14
+2026-04-14 18:34:19,686 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:19,797 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:19,797 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:19,800 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @4053391.74, P&L: -315.59
+2026-04-14 18:34:19,800 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:19,917 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:19,917 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:19,920 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 18:34:19,920 - trading_bot.trading_engine - [32mINFO[0m - Cycle 60: SELL Signal Generated
+2026-04-14 18:34:19,920 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3226461.19, SL: 3356043.49, TP: 2967296.61
+2026-04-14 18:34:19,920 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00038742 @3226461.19
+2026-04-14 18:34:20,924 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:21,018 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:21,019 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:21,021 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @2937738.06, P&L: +111.86
+2026-04-14 18:34:21,021 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:21,165 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:21,165 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:22,171 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:22,289 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:22,289 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:23,295 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:23,449 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:23,449 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:24,458 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:24,581 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:24,581 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:25,589 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:25,704 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:25,704 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:25,707 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: BUY - Bullish divergence detected
+2026-04-14 18:34:25,707 - trading_bot.trading_engine - [32mINFO[0m - Cycle 65: BUY Signal Generated
+2026-04-14 18:34:25,707 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 2980691.85, SL: 2850250.16, TP: 3241575.22
+Liquidation buffer may be insufficient. SL: 2850250.1599612706, Liq: 4967819.746730574
+2026-04-14 18:34:25,707 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00041937 @2980691.85
+2026-04-14 18:34:26,712 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:26,857 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:26,858 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:26,862 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @3733724.49, P&L: +315.80
+2026-04-14 18:34:26,862 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:27,017 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:27,017 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:27,020 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - MACD bearish crossover
+2026-04-14 18:34:27,020 - trading_bot.trading_engine - [32mINFO[0m - Cycle 66: SELL Signal Generated
+2026-04-14 18:34:27,020 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 4487019.87, SL: 4711370.86, TP: 4036459.88
+2026-04-14 18:34:27,020 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00027858 @4487019.87
+2026-04-14 18:34:28,025 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:28,120 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:28,121 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:28,123 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @3493836.46, P&L: +276.68
+2026-04-14 18:34:28,123 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:28,225 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:28,225 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:28,228 - trading_bot.trading_engine - [32mINFO[0m - Cycle 67: BUY Signal Generated
+2026-04-14 18:34:28,228 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3244875.94, SL: 3087311.25, TP: 3560005.31
+Liquidation buffer may be insufficient. SL: 3087311.252468852, Liq: 5408126.561210824
+2026-04-14 18:34:28,228 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00038522 @3244875.94
+2026-04-14 18:34:29,230 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:29,332 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:29,333 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:29,335 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @4049459.91, P&L: +309.94
+2026-04-14 18:34:29,335 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:29,428 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:29,429 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:29,431 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - MACD bearish crossover
+2026-04-14 18:34:29,431 - trading_bot.trading_engine - [32mINFO[0m - Cycle 68: SELL Signal Generated
+2026-04-14 18:34:29,431 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 4350216.10, SL: 4554553.70, TP: 3941540.91
+2026-04-14 18:34:29,432 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00028734 @4350216.10
+2026-04-14 18:34:30,433 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:30,614 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:30,615 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:30,620 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @4570045.32, P&L: -63.17
+2026-04-14 18:34:30,621 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:30,748 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:30,749 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:31,757 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:31,905 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:31,906 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:32,912 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:33,021 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:33,021 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:34,029 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:34,161 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:34,162 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:35,168 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:35,305 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:35,305 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:36,310 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:36,415 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:36,415 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:36,418 - trading_bot.trading_engine - [32mINFO[0m - Cycle 74: SELL Signal Generated
+2026-04-14 18:34:36,418 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 5111913.52, SL: 5367509.20, TP: 4571237.57
+2026-04-14 18:34:36,418 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00024453 @5111913.52
+2026-04-14 18:34:37,423 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:37,598 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:37,599 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:37,604 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @3322244.32, P&L: +437.62
+2026-04-14 18:34:37,604 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:37,713 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:37,713 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:38,720 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:38,837 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:38,837 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:38,840 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: BUY - Bullish divergence detected
+2026-04-14 18:34:38,840 - trading_bot.trading_engine - [32mINFO[0m - Cycle 76: BUY Signal Generated
+2026-04-14 18:34:38,840 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3457089.69, SL: 3298731.24, TP: 3773806.61
+Liquidation buffer may be insufficient. SL: 3298731.2351361816, Liq: 5761816.1576141175
+2026-04-14 18:34:38,840 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00036158 @3457089.69
+2026-04-14 18:34:39,844 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:39,967 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:39,968 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:39,971 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @2535464.93, P&L: -333.24
+2026-04-14 18:34:39,971 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:40,065 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:40,065 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:41,070 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:41,177 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:41,177 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:41,179 - trading_bot.trading_engine - [32mINFO[0m - Cycle 78: SELL Signal Generated
+2026-04-14 18:34:41,179 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3571561.42, SL: 3718611.65, TP: 3277460.97
+2026-04-14 18:34:41,179 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00034999 @3571561.42
+2026-04-14 18:34:42,182 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:42,281 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:42,281 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:42,283 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @4109598.73, P&L: -188.31
+2026-04-14 18:34:42,284 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:42,409 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:42,410 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:43,413 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:43,589 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:43,590 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:43,595 - trading_bot.trading_engine - [32mINFO[0m - Cycle 80: SELL Signal Generated
+2026-04-14 18:34:43,595 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 2578260.16, SL: 2705244.40, TP: 2324291.68
+2026-04-14 18:34:43,595 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00048482 @2578260.16
+2026-04-14 18:34:44,596 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:44,762 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:44,763 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:44,768 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @3839116.35, P&L: -611.29
+2026-04-14 18:34:44,768 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:44,937 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:44,937 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:44,940 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 18:34:44,940 - trading_bot.trading_engine - [32mINFO[0m - Cycle 81: SELL Signal Generated
+2026-04-14 18:34:44,940 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3634061.23, SL: 3799025.47, TP: 3304132.75
+2026-04-14 18:34:44,940 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00034397 @3634061.23
+2026-04-14 18:34:45,940 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:46,114 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:46,115 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:46,119 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:46,233 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:46,233 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:46,237 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: BUY - MACD bullish crossover
+2026-04-14 18:34:46,237 - trading_bot.trading_engine - [32mINFO[0m - Cycle 82: BUY Signal Generated
+2026-04-14 18:34:46,237 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3512965.66, SL: 3352861.20, TP: 3833174.57
+Liquidation buffer may be insufficient. SL: 3352861.2045393935, Liq: 5854942.768092682
+2026-04-14 18:34:46,237 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00035582 @3512965.66
+2026-04-14 18:34:47,241 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:47,363 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:47,364 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:47,366 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @3109857.23, P&L: -143.44
+2026-04-14 18:34:47,366 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:47,465 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:47,465 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:48,470 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:48,585 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:48,585 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:48,588 - trading_bot.trading_engine - [32mINFO[0m - Cycle 84: BUY Signal Generated
+2026-04-14 18:34:48,588 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3091900.86, SL: 2937305.82, TP: 3410859.61
+Liquidation buffer may be insufficient. SL: 2937305.818434279, Liq: 5153168.102516279
+2026-04-14 18:34:48,588 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00040428 @3091900.86
+2026-04-14 18:34:49,590 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:49,758 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:49,759 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:49,763 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @4798482.70, P&L: +689.94
+2026-04-14 18:34:49,763 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:49,881 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:49,881 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:50,889 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:51,089 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:51,090 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:51,094 - trading_bot.trading_engine - [32mINFO[0m - Cycle 86: SELL Signal Generated
+2026-04-14 18:34:51,094 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 2999437.37, SL: 3117421.09, TP: 2763469.93
+2026-04-14 18:34:51,094 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00041674 @2999437.37
+2026-04-14 18:34:52,096 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:52,217 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:52,217 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:52,220 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @2574637.00, P&L: +177.03
+2026-04-14 18:34:52,221 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:52,654 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:52,655 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:52,660 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - MACD bearish crossover
+2026-04-14 18:34:52,660 - trading_bot.trading_engine - [32mINFO[0m - Cycle 87: SELL Signal Generated
+2026-04-14 18:34:52,660 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3296290.27, SL: 3424145.74, TP: 3040579.35
+2026-04-14 18:34:52,660 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00037921 @3296290.27
+2026-04-14 18:34:53,665 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:53,891 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:53,892 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:53,896 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @3994840.09, P&L: -264.90
+2026-04-14 18:34:53,896 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:54,009 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:54,009 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:54,011 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: BUY - Bullish divergence detected
+2026-04-14 18:34:54,012 - trading_bot.trading_engine - [32mINFO[0m - Cycle 88: BUY Signal Generated
+2026-04-14 18:34:54,012 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 4137352.14, SL: 3978448.07, TP: 4455160.29
+Liquidation buffer may be insufficient. SL: 3978448.0668899445, Liq: 6895586.8995434
+2026-04-14 18:34:54,012 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00030213 @4137352.14
+2026-04-14 18:34:55,012 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:55,137 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:55,137 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:55,140 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @3346738.30, P&L: -238.86
+2026-04-14 18:34:55,140 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:55,325 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:55,326 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:55,330 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: BUY - Bullish divergence detected
+2026-04-14 18:34:55,330 - trading_bot.trading_engine - [32mINFO[0m - Cycle 89: BUY Signal Generated
+2026-04-14 18:34:55,330 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3164086.16, SL: 3026641.46, TP: 3438975.55
+Liquidation buffer may be insufficient. SL: 3026641.462745734, Liq: 5273476.928613129
+2026-04-14 18:34:55,330 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00039506 @3164086.16
+2026-04-14 18:34:56,335 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:34:56,510 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:56,511 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:56,516 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @4138089.78, P&L: +384.79
+2026-04-14 18:34:56,516 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:56,759 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:56,759 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:57,767 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:57,921 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:57,922 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:34:58,930 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:34:59,032 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:34:59,033 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:35:00,037 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:35:00,155 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:35:00,156 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:35:00,158 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - Bearish divergence detected
+2026-04-14 18:35:00,159 - trading_bot.trading_engine - [32mINFO[0m - Cycle 93: SELL Signal Generated
+2026-04-14 18:35:00,159 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3598166.19, SL: 3760668.07, TP: 3273162.43
+2026-04-14 18:35:00,159 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00034740 @3598166.19
+2026-04-14 18:35:01,164 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:35:01,265 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:35:01,265 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:35:01,267 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @3964392.79, P&L: -127.23
+2026-04-14 18:35:01,267 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:35:01,434 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:35:01,435 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:35:02,443 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:35:02,690 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:35:02,690 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:35:02,695 - trading_bot.advanced_strategies - [32mINFO[0m - BTCINR: SELL - MACD bearish crossover
+2026-04-14 18:35:02,695 - trading_bot.trading_engine - [32mINFO[0m - Cycle 95: SELL Signal Generated
+2026-04-14 18:35:02,695 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3742068.69, SL: 3923221.35, TP: 3379763.36
+2026-04-14 18:35:02,695 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00033404 @3742068.69
+2026-04-14 18:35:03,700 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:35:03,801 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:35:03,801 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:35:03,803 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @4275319.52, P&L: -178.13
+2026-04-14 18:35:03,804 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:35:03,913 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:35:03,913 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:35:03,916 - trading_bot.trading_engine - [32mINFO[0m - Cycle 96: SELL Signal Generated
+2026-04-14 18:35:03,916 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3311862.90, SL: 3441988.11, TP: 3051612.48
+2026-04-14 18:35:03,916 - trading_bot.trading_engine - [32mINFO[0m - PAPER: SELL BTCINR x0.00037743 @3311862.90
+2026-04-14 18:35:04,920 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:35:05,033 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:35:05,033 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:35:05,035 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @3813006.49, P&L: -189.15
+2026-04-14 18:35:05,036 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:35:05,125 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:35:05,125 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:35:05,128 - trading_bot.trading_engine - [32mINFO[0m - Cycle 97: BUY Signal Generated
+2026-04-14 18:35:05,128 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 3157609.55, SL: 2999729.08, TP: 3503526.30
+Liquidation buffer may be insufficient. SL: 2999729.0772042135, Liq: 5262682.591586339
+2026-04-14 18:35:05,128 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00039587 @3157609.55
+2026-04-14 18:35:06,128 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:35:06,233 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:35:06,233 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:35:06,235 - trading_bot.trading_engine - [32mINFO[0m - Position BTCINR HIT TP: closed @4685732.15, P&L: +604.94
+2026-04-14 18:35:06,235 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:35:06,345 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:35:06,345 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:35:07,351 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:35:07,465 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:35:07,465 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:35:07,468 - trading_bot.trading_engine - [32mINFO[0m - Cycle 99: BUY Signal Generated
+2026-04-14 18:35:07,468 - trading_bot.trading_engine - [32mINFO[0m -   Entry: 4668303.57, SL: 4478821.76, TP: 5047267.19
+Liquidation buffer may be insufficient. SL: 4478821.757940278, Liq: 7780505.946454083
+2026-04-14 18:35:07,468 - trading_bot.trading_engine - [32mINFO[0m - PAPER: BUY BTCINR x0.00026776 @4668303.57
+2026-04-14 18:35:08,468 - trading_bot.market_data - [32mINFO[0m - MarketDataAnalyzer initialized
+2026-04-14 18:35:08,641 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:35:08,642 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:35:08,647 - trading_bot.trading_engine - [33mWARNING[0m - Position BTCINR HIT SL: closed @3764992.91, P&L: -241.87
+2026-04-14 18:35:08,647 - trading_bot.advanced_strategies - [32mINFO[0m - Creating advanced macd strategy for BTCINR
+2026-04-14 18:35:08,753 - trading_bot.market_data - [32mINFO[0m - Generating synthetic candlestick data for BTCINR (API unavailable)
+2026-04-14 18:35:08,755 - trading_bot.market_data - [32mINFO[0m - Generated 200 synthetic candles for BTCINR
+2026-04-14 18:35:09,759 - trading_bot.trading_engine - [33mWARNING[0m - Shutting down...
+2026-04-14 18:35:09,760 - trading_bot.trading_engine - [32mINFO[0m - ======================================================================
+2026-04-14 18:35:09,760 - trading_bot.trading_engine - [32mINFO[0m - Final Equity: $5000.00
+2026-04-14 18:35:09,760 - trading_bot.trading_engine - [32mINFO[0m - P&L: $2323.83 (46.48%)
+2026-04-14 18:35:09,760 - trading_bot.trading_engine - [32mINFO[0m - Trades: 56
+2026-04-14 18:35:09,760 - trading_bot.trading_engine - [32mINFO[0m - ======================================================================
+
+✅ Paper Trading Complete!
+
